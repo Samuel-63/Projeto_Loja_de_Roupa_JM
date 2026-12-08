@@ -1,0 +1,13 @@
+{
+  // Faz o VS Code verificar o JavaScript e apontar erros na linha (junto com o Error Lens).
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "checkJs": false,
+    "strict": false,
+    "noImplicitAny": false,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"]
+  },
+  "include": ["js/**/*.js"]
+}

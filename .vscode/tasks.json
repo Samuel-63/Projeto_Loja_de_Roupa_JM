@@ -1,0 +1,36 @@
+{
+  // Terminal > Executar Tarefa...  (ou Ctrl+Shift+P → "Tasks: Run Task")
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Enviar para o GitHub (atualiza o site)",
+      "type": "shell",
+      "command": "git add -A; git commit -m \"${input:mensagem}\"; git push",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "shared" }
+    },
+    {
+      "label": "Baixar últimas mudanças do GitHub",
+      "type": "shell",
+      "command": "git pull",
+      "problemMatcher": []
+    },
+    {
+      "label": "Abrir site no ar",
+      "type": "shell",
+      "command": "start https://samuel-63.github.io/Projeto_Loja_de_Roupa_JM/",
+      "windows": { "command": "Start-Process https://samuel-63.github.io/Projeto_Loja_de_Roupa_JM/" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Verificar erros no código (ESLint)",
+      "type": "shell",
+      "command": "npx eslint js",
+      "problemMatcher": ["$eslint-stylish"],
+      "group": { "kind": "test", "isDefault": true }
+    }
+  ],
+  "inputs": [
+    { "id": "mensagem", "type": "promptString", "description": "O que você mudou?", "default": "Atualiza o catálogo" }
+  ]
+}

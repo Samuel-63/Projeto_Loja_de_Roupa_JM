@@ -1,0 +1,15 @@
+{
+  "name": "jm-catalogo",
+  "private": true,
+  "type": "module",
+  "description": "Catálogo JM com pedido pelo WhatsApp",
+  "scripts": {
+    "verificar": "eslint js",
+    "site": "npx --yes serve -l 5500 ."
+  },
+  "devDependencies": {
+    "@eslint/js": "9.17.0",
+    "eslint": "9.17.0",
+    "globals": "15.14.0"
+  }
+}

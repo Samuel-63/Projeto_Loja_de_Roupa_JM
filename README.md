@@ -39,6 +39,8 @@ Login inicial no modo demonstração: **usuário `admin` · senha `jm2026`**. Tr
 
 **Rascunho → pré-visualizar → publicar.** Tudo que o dono edita fica salvo como *rascunho*. Com **Pré-visualizar** ele vê o site como vai ficar (celular, tablet e computador). Só ao tocar em **Publicar** os clientes recebem as mudanças, e recebem na hora, sem recarregar a página.
 
+> 📘 **Vai editar o código à mão?** Veja o guia [COMO-EDITAR.md](COMO-EDITAR.md): onde mudar cada coisa, como achar erros e como enviar para o ar.
+
 ## Como rodar no computador
 
 Os arquivos usam módulos JavaScript, então precisam de um servidor local (abrir com dois cliques não funciona):

@@ -1,0 +1,10 @@
+{
+  // F5 abre o site no Chrome com depuração (pontos de parada no JavaScript).
+  // Antes, ligue o Live Server (botão "Go Live" na barra de baixo).
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Catálogo (cliente)", "type": "chrome", "request": "launch", "url": "http://localhost:5500/index.html", "webRoot": "${workspaceFolder}" },
+    { "name": "Painel do dono", "type": "chrome", "request": "launch", "url": "http://localhost:5500/admin.html", "webRoot": "${workspaceFolder}" },
+    { "name": "Catálogo no celular (simulado)", "type": "chrome", "request": "launch", "url": "http://localhost:5500/index.html", "webRoot": "${workspaceFolder}", "runtimeArgs": ["--window-size=420,900", "--user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148"] }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  // Digite o prefixo e aperte Tab para inserir o modelo.
+  "Novo produto (dados.js)": {
+    "scope": "javascript",
+    "prefix": "jm-produto",
+    "body": [
+      "{",
+      "  id: '${1:p8}', nome: '${2:Nome do produto}', categoria: '${3|camisetas,jeans,combos,acessorios|}', preco: ${4:199.9}, descontoPct: ${5:0},",
+      "  imagens: ['img/${6:foto.jpg}'], destaque: ${7|true,false|}, ativo: true, novo: ${8|true,false|},",
+      "  tamanhos: ['P', 'M', 'G', 'GG'],",
+      "  descricao: '${9:Descrição da peça.}',",
+      "},"
+    ],
+    "description": "Modelo de produto para colar na lista produtos em js/dados.js"
+  },
+  "Nova região de frete (dados.js)": {
+    "scope": "javascript",
+    "prefix": "jm-frete",
+    "body": ["{ id: '${1:r5}', nome: '${2:Nome da região}', palavras: ['${3:Bairro}'], valor: ${4:15} },"],
+    "description": "Região de frete por bairro"
+  },
+  "Novo banner (dados.js)": {
+    "scope": "javascript",
+    "prefix": "jm-banner",
+    "body": [
+      "{",
+      "  id: '${1:b3}', etiqueta: '${2:NOVA COLEÇÃO}', titulo: '${3:FRASE PRINCIPAL}',",
+      "  subtitulo: '${4:Texto de apoio.}', imagem: 'img/${5:foto.jpg}',",
+      "  botao: '${6:Ver coleção}', alvo: '${7:colecao}', botao2: '', alvo2: '',",
+      "},"
+    ]
+  },
+  "Novo cupom (dados.js)": {
+    "scope": "javascript",
+    "prefix": "jm-cupom",
+    "body": ["{ codigo: '${1:CUPOM15}', pct: ${2:15}, ativo: true },"]
+  }
+}
