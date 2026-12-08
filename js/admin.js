@@ -205,7 +205,7 @@ function abrirPrevia(hash = '') {
 // ─────────────────────────────── login ───────────────────────────────
 function telaLogin(erro = '') {
   $('#app').innerHTML = `<div class="login"><form class="login-caixa" id="formLogin">
-    <span class="logo"><img src="img/logo-jm.png" alt="JM Clothing"></span>
+    <span class="logo"><img src="img/logo-jm.png" alt="JM"></span>
     <h1>Painel do administrador</h1>
     <p>Acesso exclusivo do dono da loja</p>
     <label class="campo"><span>Usuário</span><input class="entrada" id="lgUsuario" autocomplete="username" required autocapitalize="none"></label>
@@ -753,7 +753,7 @@ document.addEventListener('click', async (e) => {
     $$('[data-c$=".nome"]').pop()?.select();
     return;
   }
-  if (alvo('[data-novo-banner]')) { rasc.banners.push({ id: novoId('b'), etiqueta: 'JM CLOTHING', titulo: 'NOVO BANNER', subtitulo: '', imagem: rasc.banners[0]?.imagem || '', botao: 'Ver coleção', alvo: 'colecao', botao2: '', alvo2: '' }); agendarSalvar(); renderConteudo(); return; }
+  if (alvo('[data-novo-banner]')) { rasc.banners.push({ id: novoId('b'), etiqueta: 'NOVA COLEÇÃO', titulo: 'NOVO BANNER', subtitulo: '', imagem: rasc.banners[0]?.imagem || '', botao: 'Ver coleção', alvo: 'colecao', botao2: '', alvo2: '' }); agendarSalvar(); renderConteudo(); return; }
   if (alvo('[data-novo-cupom]')) { rasc.descontos.cupons.push({ codigo: 'CUPOM' + (rasc.descontos.cupons.length + 1), pct: 10, ativo: true }); agendarSalvar(); renderConteudo(); return; }
   if (alvo('[data-nova-regiao]')) { rasc.frete.regioes.push({ id: novoId('r'), nome: 'Nova região', palavras: [], valor: rasc.frete.padrao }); agendarSalvar(); renderConteudo(); return; }
   if (alvo('[data-nova-politica]')) { (rasc.loja.politicas ??= []).push({ id: novoId('pol'), titulo: 'Nova página', texto: '' }); agendarSalvar(); renderConteudo(); return; }

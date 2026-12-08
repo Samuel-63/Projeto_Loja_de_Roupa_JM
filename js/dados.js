@@ -4,7 +4,7 @@ export const TAMANHOS = ['P', 'M', 'G', 'GG'];
 export const ESTADO_INICIAL = {
   versao: 1,
   loja: {
-    nome: 'JM Clothing',
+    nome: 'JM',
     descricao: 'Moda masculina premium, urbana e atemporal. Peças versáteis, com caimento impecável, que unem estilo, qualidade e presença.',
     whatsapp: '5563999697540',
     instagram: 'jotamen.store',
@@ -14,7 +14,7 @@ export const ESTADO_INICIAL = {
       lat: -10.2318,
       lng: -48.3312,
     },
-    saudacaoPedido: 'Olá, JM Clothing! Quero finalizar meu pedido:',
+    saudacaoPedido: 'Olá, JM! Quero finalizar meu pedido:',
     sac: {
       telefone: '(63) 99969-7540',
       email: 'teste@gmail.com',
@@ -50,7 +50,7 @@ export const ESTADO_INICIAL = {
   banners: [
     {
       id: 'b1',
-      etiqueta: 'JM CLOTHING',
+      etiqueta: 'NOVA COLEÇÃO',
       titulo: 'PRESENÇA SE VESTE.',
       subtitulo: 'Moda masculina premium para quem valoriza estilo, presença e atitude.',
       imagem: 'img/hero-casual-premium.jpg',
@@ -61,7 +61,7 @@ export const ESTADO_INICIAL = {
     },
     {
       id: 'b2',
-      etiqueta: 'NOVA COLEÇÃO',
+      etiqueta: 'LANÇAMENTO',
       titulo: 'JEANS TREZZE',
       subtitulo: 'Lavagens exclusivas, caimento reto e acabamento premium.',
       imagem: 'img/calca-trezze-preta.jpg',

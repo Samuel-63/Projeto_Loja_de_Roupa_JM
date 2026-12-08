@@ -148,7 +148,7 @@ function renderRodape() {
 
   $('#rodape').innerHTML = `<div class="container">
     <div class="rodape-grade">
-      <div><a href="#/" class="logo" aria-label="Início"><img src="${img(estado.tema.logo)}" alt="JM Clothing"></a><p style="max-width:320px;margin:14px 0 0">${esc(l.descricao)}</p>
+      <div><a href="#/" class="logo" aria-label="Início"><img src="${img(estado.tema.logo)}" alt="JM"></a><p style="max-width:320px;margin:14px 0 0">${esc(l.descricao)}</p>
         <div class="redes"><a href="${esc(linkFalarDono(l))}" target="_blank" rel="noopener" aria-label="WhatsApp">${SVG_WHATS}</a>${linkInsta(l) ? `<a href="${esc(linkInsta(l))}" target="_blank" rel="noopener" aria-label="Instagram">${SVG_INSTA}</a>` : ''}</div></div>
       <div><h4>Loja</h4><ul>${estado.categorias.map((c) => `<li><a href="#/cat/${esc(c.id)}">${esc(c.nome)}</a></li>`).join('')}</ul></div>
       <div><h4>Ajuda</h4><ul>

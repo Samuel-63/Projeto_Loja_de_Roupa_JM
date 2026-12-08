@@ -1,6 +1,6 @@
-# JM Clothing · Catálogo com pedido pelo WhatsApp
+# JM · Catálogo com pedido pelo WhatsApp
 
-Catálogo online da **JM Clothing** (moda masculina premium · Palmas - TO). Não é uma loja virtual com pagamento: é um **link** onde o cliente vê as peças, escolhe o tamanho, informa os dados de entrega e **finaliza o pedido no WhatsApp** do dono da loja, que combina o pagamento.
+Catálogo online da **JM** (moda masculina premium · Palmas - TO). Não é uma loja virtual com pagamento: é um **link** onde o cliente vê as peças, escolhe o tamanho, informa os dados de entrega e **finaliza o pedido no WhatsApp** do dono da loja, que combina o pagamento.
 
 - `index.html`: o catálogo (o link que vai para os clientes)
 - `admin.html`: o painel do dono (login com usuário e senha)
