@@ -1,0 +1,16 @@
+rules_version = '2';
+// Regras de segurança do Firestore para a JM Clothing.
+// Troque o e-mail abaixo pelo e-mail do administrador criado no Firebase Authentication.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function ehAdmin() {
+      return request.auth != null && request.auth.token.email == 'admin@jmclothing.app';
+    }
+    // O que os clientes veem: qualquer pessoa lê, só o admin publica.
+    match /loja/publicado { allow read: if true; allow write: if ehAdmin(); }
+    // Rascunho do painel: só o admin.
+    match /loja/rascunho { allow read, write: if ehAdmin(); }
+    // Fotos enviadas pelo painel: todos leem, só o admin envia.
+    match /imagens/{id} { allow read: if true; allow create, update, delete: if ehAdmin(); }
+  }
+}
