@@ -555,8 +555,8 @@ function secLoja() {
       ${campo('Telefone do SAC', 'loja.sac.telefone', { modo: 'tel' })}
       ${campo('E-mail do SAC', 'loja.sac.email', { tipo: 'email' })}
       ${campo('Horário de atendimento', 'loja.sac.horario', { classe: 'inteiro', max: 80 })}
-      ${campo('Razão social', 'loja.razaoSocial', { max: 80 })}
-      ${campo('CNPJ', 'loja.cnpj', { max: 18, ph: '00.000.000/0001-00' })}
+      ${campo('Razão social', 'loja.razaoSocial', { max: 80, ajuda: 'Opcional' })}
+      ${campo('CNPJ', 'loja.cnpj', { max: 18, ph: '00.000.000/0001-00', ajuda: 'Opcional: em branco, não aparece no site' })}
       ${campo('Ano de fundação', 'loja.fundacao', { t: 'int', modo: 'numeric', ajuda: 'Mostra "© 2024–2026" no rodapé' })}
     </div>
   </div>

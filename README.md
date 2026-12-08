@@ -93,7 +93,7 @@ Ideias para entender o código:
 
 ## Antes de divulgar o link
 
-- [ ] Em *Dados da loja*: o **número real do WhatsApp** (formato `55` + DDD + número), o endereço e a latitude/longitude reais, o CNPJ, o e-mail e o telefone do SAC.
+- [ ] Em *Dados da loja*: trocar o endereço provisório (Quadra 1103 Sul) e a latitude/longitude pelo endereço real, e o e-mail de teste do SAC. CNPJ e razão social são opcionais.
 - [ ] Trocar a senha do painel (ou configurar o Firebase).
 - [ ] Revisar preços, tamanhos e fotos dos produtos.
 - [ ] Publicar o site (GitHub Pages, Netlify ou Vercel; é tudo estático).

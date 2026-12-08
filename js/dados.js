@@ -6,22 +6,22 @@ export const ESTADO_INICIAL = {
   loja: {
     nome: 'JM Clothing',
     descricao: 'Moda masculina premium, urbana e atemporal. Peças versáteis, com caimento impecável, que unem estilo, qualidade e presença.',
-    whatsapp: '5563999999999',
+    whatsapp: '5563999697540',
     instagram: 'jotamen.store',
     horario: 'Seg. a sáb. · 9h às 19h',
     endereco: {
-      texto: 'Av. Juscelino Kubitschek, Quadra 104 Norte, Palmas - TO',
-      lat: -10.1806,
-      lng: -48.3326,
+      texto: 'Quadra 1103 Sul, Av. Teotônio Segurado, Plano Diretor Sul, Palmas - TO',
+      lat: -10.2318,
+      lng: -48.3312,
     },
     saudacaoPedido: 'Olá, JM Clothing! Quero finalizar meu pedido:',
     sac: {
-      telefone: '(63) 99999-9999',
-      email: 'contato@jmclothing.com.br',
+      telefone: '(63) 99969-7540',
+      email: 'teste@gmail.com',
       horario: 'Seg. a sex. das 9h às 18h · Sáb. das 9h às 13h',
     },
-    razaoSocial: 'JM Clothing Moda Masculina LTDA',
-    cnpj: '00.000.000/0001-00',
+    razaoSocial: '',
+    cnpj: '',
     fundacao: 2024,
     politicas: [
       {
